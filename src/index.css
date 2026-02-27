@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #000000; /* Black */
+  --color-primary-light: #f7fee7; /* Lime-50 */
+  --color-secondary: #ffffff;
+  --color-accent: #84cc16; /* Lime-500 (Neon Green-ish) */
+  --color-accent-hover: #65a30d; /* Lime-600 */
+}
